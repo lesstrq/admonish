@@ -1,0 +1,17 @@
+*.test
+*.out
+/bin/
+/dist/
+
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+.env
+.env.local
+
+mise.local.toml
+.mise.local.toml
+
+go.work.sum

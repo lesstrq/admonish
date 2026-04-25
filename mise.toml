@@ -1,0 +1,12 @@
+[tools]
+go = "1.26.2"
+buf = "1.68.4"
+sqlc = "1.31.1"
+"go:github.com/golang-migrate/migrate/v4/cmd/migrate" = { version = "v4.19.1", tags = "postgres" }
+golangci-lint = "2.11.4"
+protoc-gen-go = "latest"
+protoc-gen-go-grpc = "latest"
+gofumpt = "0.9.2"
+"go:golang.org/x/vuln/cmd/govulncheck" = "v1.1.4"
+mockery = "3.7.0"
+task = "3.50.0"
